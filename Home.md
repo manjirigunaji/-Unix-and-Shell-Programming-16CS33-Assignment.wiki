@@ -6,10 +6,11 @@ Command : zforce , zgrep
 Syntax: zforce filename
 
 command explanation: first create a text file then using zforce zip the particular file.
-![](       -Unix-and-Shell-Programming-16CS33-Assignment/zgrep.jpeg     )
+
 
  Description-zgrep: zgrep is used to invoke the grep on compressed or gziped files. All options specified are passed directly to grep. If no file is specified, then the standard input is decompressed if necessary and fed to grep. Otherwise the given files are uncompressed if necessary and fed to grep.
 
 Syntax: zgrep [ grep_options ] filename
 
-command explanation: first create a text file then using gzip zip the file then using zgrep command  specify the words which you want to find in a file
+command explanation: first create a text file then using gzip zip the file then using zgrep command  specify the words which you want to find in a file.
+![](       -Unix-and-Shell-Programming-16CS33-Assignment/zgrep.jpeg     )
