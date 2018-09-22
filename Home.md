@@ -13,4 +13,4 @@ command explanation: first create a text file then using zforce zip the particul
 Syntax: zgrep [ grep_options ] filename
 
 command explanation: first create a text file then using gzip zip the file then using zgrep command  specify the words which you want to find in a file.
-![](       -Unix-and-Shell-Programming-16CS33-Assignment/zgrep.jpeg     )
+![](https://github.com/manjirigunaji/-Unix-and-Shell-Programming-16CS33-Assignment/blob/master/zgrep.jpeg)
